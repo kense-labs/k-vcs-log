@@ -1,6 +1,6 @@
 # k-vcs-log
 
-K0932 · 提交历史过滤 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0932 · 提交历史过滤 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 提交历史链遍历与过滤器，支持最大输出条数限制与 --no-merges 过滤，并检测提交父指针环路防止无限循环。
 
@@ -11,7 +11,7 @@ K0932 · 提交历史过滤 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_log;`：
 
 ```sh
-k add kense-labs/k-vcs-log --version "^0.1.0"
+k add kense-labs/k-vcs-log --version "^0.1.1"
 k lock
 k audit
 ```
