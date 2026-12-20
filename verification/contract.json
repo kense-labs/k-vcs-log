@@ -1,0 +1,8 @@
+{
+  "scope": "提交历史链遍历与过滤器，支持最大输出条数限制与 --no-merges 过滤，并检测提交父指针环路防止无限循环。",
+  "domain": "历史链长度、合并标志、max_count 限制与环路拓扑共 32 组遍历过滤校验。",
+  "mutant": [
+    "        if !no_merges || !is_merge[cur] {",
+    "        if true {"
+  ]
+}
