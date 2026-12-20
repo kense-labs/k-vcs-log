@@ -13,5 +13,8 @@ fn main() {
     let e = vcs_log::walk_history(cyc[..], cm[..], 0, 10, false);
     assert(!e.ok && e.rc == 2);
     assert(vcs_log::log_diagnostic(e.rc) == "commit_parent_cycle_detected");
+    assert(vcs_log::log_diagnostic(99) == "unknown_error");
+    let e1 = vcs_log::walk_history(p[..], m[..], -1, 10, false);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
