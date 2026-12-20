@@ -1,7 +1,7 @@
 namespace vcs_log;
 
 import std;
-import .internal.core;
+import .internal.vcs_log_core;
 
 struct LogResult {
     ok:      bool = false,
@@ -27,7 +27,7 @@ fn walk_history(parents: const i64[:], is_merge: const bool[:], head: i64, max_c
     var vis:  i64 = 0;
     var emit: i64 = 0;
     while cur >= 0 && emit < max_count {
-        if cur >= n || core::bit_seen(seen, cur) {
+        if cur >= n || vcs_log_core::bit_seen(seen, cur) {
             return LogResult { ok: false, rc: 2, emitted: emit, visited: vis };
         }
         seen = seen | (1 << cur);

@@ -1,4 +1,4 @@
-namespace core;
+namespace vcs_log_core;
 
 import std;
 
