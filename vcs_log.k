@@ -10,14 +10,14 @@ struct LogResult {
     visited: i64  = 0,
 }
 
-fn log_diagnostic(rc: i64) -> const u8[:] {
+inline fn log_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_head_or_limit"; }
     if rc == 2 { return "commit_parent_cycle_detected"; }
     return "unknown_error";
 }
 
-fn walk_history(parents: const i64[:], is_merge: const bool[:], head: i64, max_count: i64, no_merges: bool) -> LogResult {
+inline fn walk_history(parents: const i64[:], is_merge: const bool[:], head: i64, max_count: i64, no_merges: bool) -> LogResult {
     let n = parents.len;
     if n == 0 || n > 8 || is_merge.len != n || head < 0 || head >= n || max_count <= 0 {
         return LogResult { ok: false, rc: 1, .. };
